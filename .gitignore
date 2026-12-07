@@ -1,0 +1,5 @@
+Assets/
+patterns */
+*.pdf
+logo-web.png
+.DS_Store

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KAIA Wellness Retreats · Propuestas web</title>
+<style>
+  :root { --ink: #10292f; --muted: #4f666b; --bg: #f4f1ea; --line: #d9d3c6; --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 17px/1.5 ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif; color: var(--ink); background: var(--bg); padding: clamp(24px, 5vw, 72px); }
+  header { max-width: 1200px; margin: 0 auto clamp(32px, 5vw, 64px); display: grid; gap: 12px; }
+  .mark { width: 44px; height: 42px; background: var(--ink); mask: url(shared/logo.png) center / contain no-repeat; -webkit-mask: url(shared/logo.png) center / contain no-repeat; }
+  h1 { font-size: clamp(32px, 5vw, 60px); line-height: 1.02; letter-spacing: -0.03em; font-weight: 650; max-width: 16ch; }
+  header p { color: var(--muted); max-width: 52ch; }
+  ol { list-style: none; padding: 0; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(32px, 4vw, 56px) clamp(16px, 2.5vw, 32px); }
+  .card { display: grid; gap: 14px; align-content: start; }
+  a { color: inherit; text-decoration: none; }
+  .shot { display: block; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 6px; background: var(--line); border: 1px solid var(--line); }
+  .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform 500ms var(--ease-out); }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  h2 { font-size: 22px; letter-spacing: -0.015em; font-weight: 600; }
+  .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .card p { color: var(--muted); font-size: 15px; max-width: 46ch; }
+  .pages { list-style: none; padding: 12px 0 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; }
+  .pages a { display: inline-block; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; font-weight: 550; transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 160ms var(--ease-out); }
+  .pages a:active { transform: scale(0.97); }
+  .shot:active img { transform: scale(0.99); }
+  @media (hover: hover) and (pointer: fine) {
+    .shot:hover img { transform: scale(1.03); }
+    h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .pages a:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  }
+  a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  @media (max-width: 760px) { ol { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .shot img, .pages a { transition: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="mark" role="img" aria-label="KAIA"></div>
+  <h1>Cuatro propuestas para kaiaretreats.com</h1>
+  <p>Cada una tiene las mismas cinco páginas. Entra por la portada o ve directo a cualquier página. Ábrelas en Chrome para ver las transiciones entre páginas y las animaciones con el scroll.</p>
+</header>
+<main>
+<ol>
+  <li class="card">
+    <a class="shot" href="propuesta-1-tropical/index.html" aria-label="Abrir Tropical Kaia"><img src="shared/previews/propuesta-1-tropical.jpg" alt="Portada de la propuesta Tropical Kaia" width="1200" height="750"></a>
+    <div class="row"><h2><a href="propuesta-1-tropical/index.html">Tropical Kaia</a></h2><span class="n">01</span></div>
+    <p>Coral, mango y turquesa, fotos con silueta de ola. La más cercana a las referencias de Rosa.</p>
+    <ul class="pages" aria-label="Páginas de Tropical Kaia"><li><a href="propuesta-1-tropical/index.html">Inicio</a></li><li><a href="propuesta-1-tropical/retiros.html">Retiros</a></li><li><a href="propuesta-1-tropical/nosotros.html">Nosotros</a></li><li><a href="propuesta-1-tropical/galeria.html">Galería</a></li><li><a href="propuesta-1-tropical/contacto.html">Contacto</a></li></ul>
+  </li>
+  <li class="card">
+    <a class="shot" href="propuesta-2-journey/index.html" aria-label="Abrir The Journey Within"><img src="shared/previews/propuesta-2-journey.jpg" alt="Portada de la propuesta The Journey Within" width="1200" height="750"></a>
+    <div class="row"><h2><a href="propuesta-2-journey/index.html">The Journey Within</a></h2><span class="n">02</span></div>
+    <p>Azul profundo de cenote y serif editorial. La más cercana a la marca actual.</p>
+    <ul class="pages" aria-label="Páginas de The Journey Within"><li><a href="propuesta-2-journey/index.html">Inicio</a></li><li><a href="propuesta-2-journey/retiros.html">Retiros</a></li><li><a href="propuesta-2-journey/nosotros.html">Nosotros</a></li><li><a href="propuesta-2-journey/galeria.html">Galería</a></li><li><a href="propuesta-2-journey/contacto.html">Contacto</a></li></ul>
+  </li>
+  <li class="card">
+    <a class="shot" href="propuesta-3-amanecer/index.html" aria-label="Abrir Amanecer"><img src="shared/previews/propuesta-3-amanecer.jpg" alt="Portada de la propuesta Amanecer" width="1200" height="750"></a>
+    <div class="row"><h2><a href="propuesta-3-amanecer/index.html">Amanecer</a></h2><span class="n">03</span></div>
+    <p>Arena, terracota y amarillo Izamal, con polaroids y aire de bitácora.</p>
+    <ul class="pages" aria-label="Páginas de Amanecer"><li><a href="propuesta-3-amanecer/index.html">Inicio</a></li><li><a href="propuesta-3-amanecer/retiros.html">Retiros</a></li><li><a href="propuesta-3-amanecer/nosotros.html">Nosotros</a></li><li><a href="propuesta-3-amanecer/galeria.html">Galería</a></li><li><a href="propuesta-3-amanecer/contacto.html">Contacto</a></li></ul>
+  </li>
+  <li class="card">
+    <a class="shot" href="propuesta-4-aqua-glass/index.html" aria-label="Abrir Aqua Splash"><img src="shared/previews/propuesta-4-aqua-glass.jpg" alt="Portada de la propuesta Aqua Splash" width="1200" height="750"></a>
+    <div class="row"><h2><a href="propuesta-4-aqua-glass/index.html">Aqua Splash</a></h2><span class="n">04</span></div>
+    <p>Pantone 14-4812, el color del año 2027, con componentes en liquid glass sobre los patrones de agua.</p>
+    <ul class="pages" aria-label="Páginas de Aqua Splash"><li><a href="propuesta-4-aqua-glass/index.html">Inicio</a></li><li><a href="propuesta-4-aqua-glass/retiros.html">Retiros</a></li><li><a href="propuesta-4-aqua-glass/nosotros.html">Nosotros</a></li><li><a href="propuesta-4-aqua-glass/galeria.html">Galería</a></li><li><a href="propuesta-4-aqua-glass/contacto.html">Contacto</a></li></ul>
+  </li>
+</ol>
+</main>
+</body>
+</html>
